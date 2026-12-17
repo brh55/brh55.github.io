@@ -40,6 +40,12 @@ The newsletter has a sibling on Instagram. I run **[@tiny.jawn](https://www.inst
 
 It captures what I'm most passionate about right now: solving mundane, small problems using technology to make the important parts of your life incrementally (or significantly) better.
 
+I'm making a few other things too:
+
+- **[Yomi](https://yomi.tinyjawns.com)** is a kids activities calendar picked for your family. It adds outings to the calendar you already use, and it's invite only for now.
+- **[Earp Works](https://earpworks.com)** is my studio for small business websites, web apps, and custom software.
+- **[Tailend Labs](https://tailendlabs.com)** is the company behind tinyjawns and Yomi.
+
 ### What I'm Excited About
 
 AI equalizes opportunity. That's what gets me.
