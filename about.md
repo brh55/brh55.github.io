@@ -32,9 +32,9 @@ Through all of it, the thread has been the same: take something complicated, und
 
 Under the hood, it runs an autonomous event discovery system powered by AI that surfaces thousands of events every month. AI agents help curate and filter through all that noise, sorting the best across categories. But the final layer is us. Every Wednesday night after the kids are asleep, my wife and I spend a couple hours reflecting, debating, and sometimes arguing about what to include. We add our editorial insight, parent-focused advice, and the kind of deeply local taste that AI can't replicate. We ship every Thursday at 5PM, and the numbers tell us people value it: close to 40% open rates and click-to-open rates in the mid teens.
 
-The newsletter has a sibling on Instagram. I run **[@tiny.jawn](https://www.instagram.com/tiny.jawn/)**, where I make short-form videos about family life in Philly that regularly reach 500K to 1M views a month. That same old instinct from the Tumblr days, building an audience around what I care about, just with a stroller now. A few that took off:
+The newsletter has a sibling on Instagram. I run **[@tiny.jawn](https://www.instagram.com/tiny.jawn/)**, where I make short-form videos about family life in Philly that now reach 1.5M+ views a month. That same old instinct from the Tumblr days, building an audience around what I care about, just with a stroller now. A few that took off:
 
-- [350K+ views, 17K likes](https://www.instagram.com/p/DgAsJnBvV0V/)
+- [1.5M views, 35K likes](https://www.instagram.com/p/DgAsJnBvV0V/), my best one so far
 - [500K+ views, 13K likes](https://www.instagram.com/p/Deuc8ZyPpaP/)
 - [80K views, 1.5K likes](https://www.instagram.com/p/Dfxx9iUvyVi/)
 
@@ -42,8 +42,8 @@ It captures what I'm most passionate about right now: solving mundane, small pro
 
 I'm making a few other things too:
 
-- **[Yomi](https://yomi.tinyjawns.com)** is a kids activities calendar picked for your family. It adds outings to the calendar you already use, and it's invite only for now.
-- **[Earp Works](https://earpworks.com)** is my studio for small business websites, web apps, and custom software.
+- **[Yomi](https://yomi.tinyjawns.com)** is a kids activities calendar picked for your family. It adds outings to the calendar you already use, and it's open for families to use today.
+- **[Earp Works](https://earpworks.com)** is my studio for small business websites, web apps, and custom software. I've built for local companies, including mortgage companies.
 - **[Tailend Labs](https://tailendlabs.com)** is the company behind tinyjawns and Yomi.
 
 ### What I'm Excited About
