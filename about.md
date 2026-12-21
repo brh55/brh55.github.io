@@ -43,7 +43,7 @@ It captures what I'm most passionate about right now: solving mundane, small pro
 I'm making a few other things too:
 
 - **[Yomi](https://yomi.tinyjawns.com)** is a kids activities calendar picked for your family. It adds outings to the calendar you already use, and it's open for families to use today.
-- **[Earp Works](https://earpworks.com)** is my studio for small business websites, web apps, and custom software. I've built for local companies, including mortgage companies.
+- **[Earp Works](https://earpworks.com)** is my studio for small business websites, web apps, and custom software. I've built for local mortgage brokers, video production companies, and more.
 - **[Tailend Labs](https://tailendlabs.com)** is the company behind tinyjawns and Yomi.
 
 ### What I'm Excited About
